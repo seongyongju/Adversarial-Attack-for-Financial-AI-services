@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.d",
+    "object": "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.o",
+    "swift-dependencies": "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/primary.swiftdeps"
+  },
+  "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/KakaoBankAIAutomator.swift": {
+    "object": "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.swift.o",
+    "swiftmodule": "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator~partial.swiftmodule",
+    "swift-dependencies": "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.swiftdeps",
+    "diagnostics": "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.dia"
+  }
+}

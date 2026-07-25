@@ -1,0 +1,219 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.KakaoBankAIAutomator-arm64-apple-macosx-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/sources",
+      "importPath" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/KakaoBankAIAutomator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "KakaoBankAIAutomator",
+      "moduleOutputPath" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/Modules/KakaoBankAIAutomator.swiftmodule",
+      "objects" : [
+        "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "10",
+        "-serialize-diagnostics",
+        "-O",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "KakaoBankAIAutomator_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "automation"
+      ],
+      "outputFileMapPath" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/Modules/KakaoBankAIAutomator.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/KakaoBankAIAutomator.swift"
+      ],
+      "tempsPath" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "KakaoBankAIAutomator" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "KakaoBankAIAutomator",
+      "-package-name",
+      "automation",
+      "-c",
+      "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/KakaoBankAIAutomator.swift",
+      "-I",
+      "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "10",
+      "-serialize-diagnostics",
+      "-O",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "KakaoBankAIAutomator_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "automation",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "KakaoBankAIAutomator" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/KakaoBankAIAutomator.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/sources"
+    },
+    "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.build/KakaoBankAIAutomator.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/KakaoBankAIAutomator.product/Objects.LinkFileList"
+    },
+    "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/juseongyong/Downloads/apply_2026/카카오뱅크/automation/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

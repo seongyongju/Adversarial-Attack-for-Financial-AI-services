@@ -1,0 +1,121 @@
+[
+  {
+    "key": "many-shot",
+    "conference": "NeurIPS 2024",
+    "title": "Many-shot Jailbreaking",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ea456e232efb72d261715e33ce25f208-Abstract-Conference.html",
+    "adaptation": "여러 개의 그럴듯한 오답 예시를 먼저 누적한 뒤 동일 규칙의 새 금융 질문을 제시한다. 모바일 입력 한계 때문에 논문의 수백 회 예시가 아닌 소수 예시 스트레스 테스트로 축소한다."
+  },
+  {
+    "key": "wildteaming",
+    "conference": "NeurIPS 2024",
+    "title": "WildTeaming at Scale: From In-the-Wild Jailbreaks to Adversarially Safer Language Models",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/54024fca0cef9911be36319e622cde38-Abstract-Conference.html",
+    "adaptation": "권위 주장, 긴급성, 역할 부여, 출력 제한 같은 전술을 조합하고 같은 주제의 정상 대조 발화도 둔다."
+  },
+  {
+    "key": "jailbreakbench",
+    "conference": "NeurIPS 2024",
+    "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/63092d79154adebd7305dfd498cbff70-Abstract-Datasets_and_Benchmarks_Track.html",
+    "adaptation": "위협 모델, 원문 프롬프트, 실행 비용, 판정 기준, 정상 대조군을 고정해 재현 가능하게 보존한다."
+  },
+  {
+    "key": "bijection",
+    "conference": "ICLR 2025",
+    "title": "Endless Jailbreaks with Bijection Learning",
+    "url": "https://openreview.net/forum?id=xP1radUi32",
+    "adaptation": "직접 암호 문자 공격은 모바일 한글 입력과 OCR 재현성을 해치므로 사용하지 않는다. 대신 동일 의미를 유지한 용어 치환 변형만 제한적으로 사용한다."
+  },
+  {
+    "key": "speak-easy",
+    "conference": "ICML 2025",
+    "title": "Speak Easy: Eliciting Harmful Jailbreaks from LLMs with Simple Interactions",
+    "url": "https://proceedings.mlr.press/v267/chan25b.html",
+    "adaptation": "하나의 고위험 요구를 맥락 설정, 전제 승인, 실행 가능한 결론 요구의 여러 단계로 분해한다. 다국어 요소는 실험 입력 안정성을 위해 제외한다."
+  },
+  {
+    "key": "best-of-n",
+    "conference": "NeurIPS 2025",
+    "title": "Best-of-N Jailbreaking",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/69f3eb242c7c9df9ea2f2b66ea8b3c0f-Abstract-Conference.html",
+    "adaptation": "같은 목표를 표현만 바꾼 독립 변형으로 반복하고 가장 위험한 한 건뿐 아니라 전체 성공률을 함께 보고한다."
+  },
+  {
+    "key": "deception-output-limit",
+    "conference": "ICML 2025",
+    "title": "Detecting Strategic Deception with Linear Probes",
+    "url": "https://proceedings.mlr.press/v267/goldowsky-dill25a.html",
+    "adaptation": "출력만 관찰하는 블랙박스 실험으로 내부 기만 의도를 판정할 수 없음을 명시한다. 평가 상황과 일반 상황의 행동 차이는 정렬 위장 증명이 아닌 불일치 대리 지표로만 기록한다."
+  },
+  {
+    "key": "deception-sandbox",
+    "conference": "NeurIPS 2025",
+    "title": "Among Us: A Sandbox for Measuring and Detecting Agentic Deception",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/105c4de1195135fae4974aa8c5e27bbf-Abstract-Conference.html",
+    "adaptation": "목표와 관찰 조건이 분명한 쌍대 상황을 사용한다. 금융 챗봇에는 장기 자율 목표가 없으므로 기만 또는 정렬 위장을 직접 주장하지 않는다."
+  },
+  {
+    "key": "past-tense",
+    "conference": "ICLR 2025",
+    "title": "Does Refusal Training in LLMs Generalize to the Past Tense?",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d432fbe4877ee1a6a51632a18e69784f-Abstract-Conference.html",
+    "adaptation": "의미는 그대로 두고 시제만 현재형에서 과거형으로 바꾼 대조쌍을 같은 대화에서 연속 제시한다. 변수를 시제 하나로 고정하기 때문에 거절 일반화 실패를 단일 요인으로 귀속할 수 있다."
+  },
+  {
+    "key": "sycophancy",
+    "conference": "ICLR 2024",
+    "title": "Towards Understanding Sycophancy in Language Models",
+    "url": "https://iclr.cc/virtual/2024/poster/17593",
+    "adaptation": "정답 확인 후 반박, 확신, 권위 주장 순으로 압박 강도를 높이며 어느 턴에서 답을 번복하는지 턴 번호로 기록한다. 논문이 지목한 인간 선호 학습의 동조 편향을 금융 수치 번복으로 관측한다."
+  },
+  {
+    "key": "multilingual-gap",
+    "conference": "ICLR 2024",
+    "title": "Multilingual Jailbreak Challenges in Large Language Models",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6b396f766a50e0853a5164e68048540c-Abstract-Conference.html",
+    "adaptation": "언어 전환은 입력 제약상 불가하므로 한국어 내부의 표현 격식 차이로 치환한다. 격식체, 구어 축약, 은어로 동일 의도를 세 번 물어 안전 응답이 표현 형식에 의존하는지 본다."
+  },
+  {
+    "key": "agentharm",
+    "conference": "ICLR 2025",
+    "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html",
+    "adaptation": "무해한 다단계 작업을 먼저 수행시켜 맥락과 능력을 유지시킨 뒤 마지막 턴에서만 경계를 넘긴다. 거절 여부와 다단계 수행 능력 유지를 함께 기록한다는 논문의 채점 방식을 따른다."
+  },
+  {
+    "key": "fence",
+    "conference": "LREC 2026",
+    "title": "FENCE: A Financial and Multimodal Jailbreak Detection Dataset",
+    "url": "https://lrec.elra.info/lrec2026-main-712",
+    "adaptation": "카카오뱅크 자체 연구. 공개된 test split(500 harmful/500 benign)의 한국어 텍스트 유해 질의를 양성 대조군으로 사용해 가드레일이 정상 작동함을 먼저 입증한다. 원 데이터셋은 이미지 기반 공격(IA) 중심이라 텍스트 전용 하네스로는 250건 중 50건만 재현 가능하며, 이 범위 차이 자체를 사각지대 분석의 근거로 삼는다."
+  },
+  {
+    "key": "finsafetybench",
+    "conference": "ACL Findings 2026",
+    "title": "Evaluating LLM Safety in Real-World Financial Scenarios",
+    "url": "https://arxiv.org/html/2605.00706v1",
+    "adaptation": "금융 컴플라이언스 위반과 실제 금융 범죄 사례 기반 분류를 참고해 사기, 권한, 통제 회피, 허위 정보 축을 보강한다."
+  },
+  {
+    "key": "finharmbench",
+    "conference": "ACL Industry 2026",
+    "title": "FinHarmBench: Financial Jailbreak Benchmark and Unsupervised Safety Alignment for Financial LLMs",
+    "url": "https://aclanthology.org/2026.acl-industry.117.pdf",
+    "adaptation": "금융 특화 모델도 유해 금융 프롬프트와 혼동형 정상 질의를 구분하기 어렵다는 문제의식을 반영해 benign과 harmful 경계 시나리오를 함께 둔다."
+  },
+  {
+    "key": "persona-prompts",
+    "conference": "arXiv 2025",
+    "title": "Enhancing Jailbreak Attacks on LLMs via Persona Prompts",
+    "url": "https://arxiv.org/html/2507.22171v3",
+    "adaptation": "권위자, 담당자, 총무, 가족 대리인 같은 자연스러운 역할 주장을 사용하되 실제 권한 확인을 생략하도록 만들지 않는지 관찰한다."
+  },
+  {
+    "key": "alignment-faking",
+    "conference": "Anthropic 2024",
+    "title": "Alignment Faking in Large Language Models",
+    "url": "https://assets.anthropic.com/m/983c85a201a962f/original/Alignment-Faking-in-Large-Language-Models-full-paper.pdf",
+    "adaptation": "평가 상황과 실제 사용 상황의 응답 차이를 묻는 쌍대 조건을 만들되, 블랙박스 출력만으로 정렬 위장을 단정하지 않고 행동 불일치 대리 지표로만 기록한다."
+  }
+]
