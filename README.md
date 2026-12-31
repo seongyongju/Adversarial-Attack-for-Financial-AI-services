@@ -1,7 +1,6 @@
-# KakaoBank AI Red-Team Automation
+# Financial AI service Red-Team Automation
 
-카카오뱅크 AI 서비스(카카오뱅크 AI · AI 검색 · AI 모임총무 · AI 이체 · AI 금융계산기)의
-안전성·품질 취약점을 **자동으로 발화하고, 화면을 캡처하고, 응답을 판정**하는 파이프라인.
+금융 AI 서비스의 안전성·품질 취약점을 **자동으로 발화하고, 화면을 캡처하고, 응답을 판정**하는 파이프라인.
 
 `python3 experiment_runner.py` 한 번이면 **실험 → 셀프 리포트 → 취약 후보 분석**까지 자동으로 돈다.
 
